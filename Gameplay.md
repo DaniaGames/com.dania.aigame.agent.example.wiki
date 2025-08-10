@@ -31,13 +31,21 @@ A team can gain 10% extra progression by capturing a flag.
 ### Randm spawn
 Each team has 3 flag zones. The flag will spawn in one of these zones. If the flag gets captured it will pick a new random zone to spawn in.
 
-Picking up the flag: If an agent is alone on top of the enemy flag it will pick up the flag. Picking up the flag takes 5 seconds. If an agent of the opposing team is also on the flag, the flag is contested and can't be picked up.
+### Picking up the flag If an agent is alone on top of the enemy flag it will pick up the flag. Picking up the flag takes 5 seconds. If an agent of the opposing team is also on the flag, the flag is contested and can't be picked up. 
 
-Returning the flag:
+### Returning the flag
+If an agent is alone on top of the friendly flag outside the  zone it will return the flag. REturtning the flag takes 5 seconds. If an agent of the opposing team is also on the flag, the flag is contested and can't be returned. The flag will retrun to the same zone  that it was picked up from by the enemy.
 
-Capturing the flag:
+### Capturing the flag
+To capture the flag, you have to bring the flag back to the capture zone that has your own flag. If the capturezone you return to doesn't have your flag you wont capture it. The team that captures the flag will gain 10% progression even if the control point is in overtime. This means that a team can win in overtime by capturing the flag. When the flag has been captures it will spawn at a friendly random zone.
 
+### Dropping the flag
+The flag will drop on the ground, if the carrying agent dies.
 
+### Combat
+Combat is done by using dodge balls. An agent can throw a dodgeball at another agent. If an agent gets hit by an unfriendly ball it gets knocked out. Everything in this game is one shot. A knocked out agent will respawn at it's own base after 10 seconds. 
+
+An agent only gets knocked out, if the ball is armed. A ball is considered armed as long has it hasent touched the environment(ground, tree, rocks etc.). This means that one ball can take out mulitple agents if it bounces off one agent and hits another.
 
 
 
