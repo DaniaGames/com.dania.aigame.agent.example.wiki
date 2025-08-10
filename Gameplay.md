@@ -1,4 +1,4 @@
-# Game Framework Rules
+# Game play rules
 
 ## Overview
 The game is played between **two teams**:  
