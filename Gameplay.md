@@ -1,4 +1,4 @@
-# Game play rules
+# Gameplay rules
 
 ## Overview
 The game is played between **two teams**:  
